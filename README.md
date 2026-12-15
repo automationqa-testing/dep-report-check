@@ -1,6 +1,6 @@
-# dep-report-check
+# dep-report-check (registry-down)
 
-Small repo to check TDL-46. The dependencies are old on purpose.
+One branch for TDL-46. Two dependency tools cannot run here, so each should show as failed, not as clean:
 
-- `main`: healthy project, libyear and npm audit report findings.
-- `registry-down`: same code, `.npmrc` points npm at a dead registry, so libyear and npm audit cannot run. They should show as failed, not as clean.
+- npm audit: `.npmrc` points npm at a dead registry.
+- pip-audit: `requirements.txt` lists a package that does not exist.
