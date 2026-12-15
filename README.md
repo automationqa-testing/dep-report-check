@@ -1,6 +1,8 @@
-# dep-report-check
+# dep-report-check (tool-errors)
 
-Small repo to check TDL-46. The dependencies are old on purpose.
+Healthy registry, but four tools get a config file they cannot read, so they crash. For TDL-46: the task error must be short fixed text, with no tool name, file name or path.
 
-- `main`: healthy project, libyear and npm audit report findings.
-- `registry-down`: same code, `.npmrc` points npm at a dead registry, so libyear and npm audit cannot run. They should show as failed, not as clean.
+- `knip.json`: knip
+- `.ncurc.json`: npm-check-updates (ncu)
+- `.dependency-cruiser.cjs`: dependency-cruiser
+- `.secrets.baseline`: detect-secrets
