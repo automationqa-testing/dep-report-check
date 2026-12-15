@@ -1,0 +1,10 @@
+{
+  "name": "dep-report-check",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Small repo to check TDL-46 (dependency tools must not report a missing result as clean)",
+  "dependencies": {
+    "lodash": "4.17.15",
+    "minimist": "1.2.0"
+  }
+}
